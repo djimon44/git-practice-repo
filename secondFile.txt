@@ -4,7 +4,9 @@ For
 The
 Task
 Something 
+Changed 
 10
 Lines
 Of 
 Sentences
+Words 
